@@ -1,0 +1,16 @@
+{
+  "quickFlag.searchFilters.eval.label": "Flag",
+  "quickFlag.previewOverlay.label": "Quick flag",
+  "quickFlag.settings.position.label": "Position",
+  "quickFlag.settings.position.options.topRight": "Top right",
+  "quickFlag.settings.position.options.bottomRight": "Bottom right",
+  "quickFlag.settings.position.options.bottomLeft": "Bottom left",
+  "quickFlag.settings.position.options.topLeft": "Top left",
+  "quickFlag.settings.show_in_viewer.label": "Show in the viewer too",
+  "quickFlag.settings.show_positive.label": "Show the positive button",
+  "quickFlag.settings.positive_label.label": "Positive label (leave blank to show only the icon)",
+  "quickFlag.settings.positive_icon.label": "Positive icon (1–2 emoji)",
+  "quickFlag.settings.show_negative.label": "Show the negative button",
+  "quickFlag.settings.negative_label.label": "Negative label (leave blank to show only the icon)",
+  "quickFlag.settings.negative_icon.label": "Negative icon (1–2 emoji)"
+}

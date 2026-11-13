@@ -95,7 +95,7 @@ function registerSearchSuggestions() {
   var s = readSettings();
   // 候補の表示名は「アイコン + ラベル」。アイコンは必須（設定が空でも既定値にフォールバック済み）、
   // ラベルは空欄なら省略してアイコンのみにする。
-  app.search.registerSuggestions('eval', '評価', [
+  app.search.registerSuggestions('eval', app.i18n.t('quickFlag.searchFilters.eval.label'), [
     { value: 'eval:positive', label: iconLabel(s.positiveIcon, s.positiveLabel) },
     { value: 'eval:negative', label: iconLabel(s.negativeIcon, s.negativeLabel) },
   ]);

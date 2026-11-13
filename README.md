@@ -25,17 +25,16 @@ Change these under Settings → Extension → Quick Flag.
 | Position | The corner of the preview where the buttons appear | Bottom right |
 | Show in the viewer too | Shows the buttons in the viewer as well | On |
 | Show the positive button | Shows the positive button | On |
-| Positive label | The positive button's text (leave blank to show only the icon) | `Pick` |
-| Positive icon | The positive button's icon (1–2 emoji) | 👍 |
+| Positive label (leave blank to show only the icon) | The positive button's text | `Pick` |
+| Positive icon (1–2 emoji) | The positive button's icon | 👍 |
 | Show the negative button | Shows the negative button | On |
-| Negative label | The negative button's text (leave blank to show only the icon) | `Reject` |
-| Negative icon | The negative button's icon (1–2 emoji) | 👎 |
+| Negative label (leave blank to show only the icon) | The negative button's text | `Reject` |
+| Negative icon (1–2 emoji) | The negative button's icon | 👎 |
 
 ## Good to know
 
 - The flag is separate from the star rating. Changing one does not change the other.
 - Changes to the settings show up right away.
-- The setting names stay in Japanese even when the app is in English.
 - This extension is not bundled with WhiteCanvas. Install it from Browse in the Extension panel.
 
 ## Source

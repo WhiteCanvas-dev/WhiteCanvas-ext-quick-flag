@@ -3,61 +3,70 @@
   "name": "Quick Flag",
   "description": "rating（星評価）とは独立に、ワンボタンで positive / negative を付けられるクイック評価機能。ラベル・アイコンはカスタマイズ可能。",
   "author": "WhiteCanvas Dev",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "minAppVersion": "0.1.0",
   "type": "plugin",
   "permissions": ["metadata:write"],
   "entry": "plugins/main.js",
   "hooks": ["media-focused", "app-started", "settings-changed", "preview-action"],
   "searchFilters": [
-    { "token": "eval", "key": "evaluation", "label": "評価" }
+    { "token": "eval", "key": "evaluation", "label": "評価", "labelKey": "quickFlag.searchFilters.eval.label" }
   ],
-  "previewOverlay": { "label": "クイック評価" },
+  "previewOverlay": { "label": "クイック評価", "labelKey": "quickFlag.previewOverlay.label" },
+  "locales": { "ja": "locales/ja.json", "en": "locales/en.json" },
   "settings": {
     "position": {
       "type": "select",
       "label": "表示位置",
+      "labelKey": "quickFlag.settings.position.label",
       "options": [
-        { "label": "右上", "value": "top-right" },
-        { "label": "右下", "value": "bottom-right" },
-        { "label": "左下", "value": "bottom-left" },
-        { "label": "左上", "value": "top-left" }
+        { "label": "右上", "labelKey": "quickFlag.settings.position.options.topRight", "value": "top-right" },
+        { "label": "右下", "labelKey": "quickFlag.settings.position.options.bottomRight", "value": "bottom-right" },
+        { "label": "左下", "labelKey": "quickFlag.settings.position.options.bottomLeft", "value": "bottom-left" },
+        { "label": "左上", "labelKey": "quickFlag.settings.position.options.topLeft", "value": "top-left" }
       ],
       "default": "bottom-right"
     },
     "show_in_viewer": {
       "type": "boolean",
       "label": "ビューアーにも表示する",
+      "labelKey": "quickFlag.settings.show_in_viewer.label",
       "default": true
     },
     "show_positive": {
       "type": "boolean",
       "label": "ポジティブ評価ボタンを表示する",
+      "labelKey": "quickFlag.settings.show_positive.label",
       "default": true
     },
     "positive_label": {
       "type": "string",
       "label": "ポジティブ評価のラベル（空欄でアイコンのみ表示）",
+      "labelKey": "quickFlag.settings.positive_label.label",
       "default": "Pick"
     },
     "positive_icon": {
       "type": "string",
       "label": "ポジティブ評価のアイコン（絵文字1〜2文字）",
+      "labelKey": "quickFlag.settings.positive_icon.label",
       "default": "👍"
     },
     "show_negative": {
       "type": "boolean",
       "label": "ネガティブ評価ボタンを表示する",
+      "labelKey": "quickFlag.settings.show_negative.label",
       "default": true
     },
     "negative_label": {
       "type": "string",
       "label": "ネガティブ評価のラベル（空欄でアイコンのみ表示）",
+      "labelKey": "quickFlag.settings.negative_label.label",
       "default": "Reject"
     },
     "negative_icon": {
       "type": "string",
       "label": "ネガティブ評価のアイコン（絵文字1〜2文字）",
+      "labelKey": "quickFlag.settings.negative_icon.label",
       "default": "👎"
     }
   },

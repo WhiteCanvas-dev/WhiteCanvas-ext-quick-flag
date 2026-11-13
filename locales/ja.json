@@ -1,0 +1,16 @@
+{
+  "quickFlag.searchFilters.eval.label": "評価",
+  "quickFlag.previewOverlay.label": "クイック評価",
+  "quickFlag.settings.position.label": "表示位置",
+  "quickFlag.settings.position.options.topRight": "右上",
+  "quickFlag.settings.position.options.bottomRight": "右下",
+  "quickFlag.settings.position.options.bottomLeft": "左下",
+  "quickFlag.settings.position.options.topLeft": "左上",
+  "quickFlag.settings.show_in_viewer.label": "ビューアーにも表示する",
+  "quickFlag.settings.show_positive.label": "ポジティブ評価ボタンを表示する",
+  "quickFlag.settings.positive_label.label": "ポジティブ評価のラベル（空欄でアイコンのみ表示）",
+  "quickFlag.settings.positive_icon.label": "ポジティブ評価のアイコン（絵文字1〜2文字）",
+  "quickFlag.settings.show_negative.label": "ネガティブ評価ボタンを表示する",
+  "quickFlag.settings.negative_label.label": "ネガティブ評価のラベル（空欄でアイコンのみ表示）",
+  "quickFlag.settings.negative_icon.label": "ネガティブ評価のアイコン（絵文字1〜2文字）"
+}
