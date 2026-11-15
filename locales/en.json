@@ -12,5 +12,6 @@
   "quickFlag.settings.positive_icon.label": "Positive icon (1–2 emoji)",
   "quickFlag.settings.show_negative.label": "Show the negative button",
   "quickFlag.settings.negative_label.label": "Negative label (leave blank to show only the icon)",
-  "quickFlag.settings.negative_icon.label": "Negative icon (1–2 emoji)"
+  "quickFlag.settings.negative_icon.label": "Negative icon (1–2 emoji)",
+  "quickFlag.manifest.description": "Quick ratings: mark items positive or negative with one button, separately from the star rating. Labels and icons can be customized."
 }
