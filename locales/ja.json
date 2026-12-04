@@ -13,5 +13,5 @@
   "quickFlag.settings.show_negative.label": "ネガティブ評価ボタンを表示する",
   "quickFlag.settings.negative_label.label": "ネガティブ評価のラベル（空欄でアイコンのみ表示）",
   "quickFlag.settings.negative_icon.label": "ネガティブ評価のアイコン（絵文字1〜2文字）",
-  "quickFlag.manifest.description": "rating（星評価）とは独立に、ワンボタンで positive / negative を付けられるクイック評価機能。ラベル・アイコンはカスタマイズ可能。"
+  "quickFlag.manifest.description": "星の評価とは別に、ワンクリックで「良い / 悪い」の印を付けます。大量の画像を選り分けるときに便利です。"
 }
