@@ -4,6 +4,8 @@
 
 Adds one-click buttons to mark items as positive or negative, separate from the star rating. Handy for sorting through large batches of AI-generated images.
 
+![The right panel with the Pick and Reject buttons over the preview](docs/screenshot.webp)
+
 ## What it does
 
 - Shows 👍 Pick and 👎 Reject buttons on the preview in the right panel and in the viewer
